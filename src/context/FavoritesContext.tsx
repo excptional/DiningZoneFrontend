@@ -15,11 +15,11 @@ export function FavoritesProvider({ children }: { children: ReactNode }) {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    userService.getCurrentUser().then((user) => {
-      setFavoriteIds(new Set(user.favoriteRestaurantIds));
-      setLoading(false);
-    });
-  }, []);
+		userService.getCurrentUser().then((user) => {
+			setFavoriteIds(new Set(user.favoriteMenuItemIds));
+			setLoading(false);
+		});
+	}, []);
 
   const toggleFavorite = (id: string) => {
     // Optimistic update so the heart icon responds instantly.
