@@ -6,23 +6,23 @@ export interface Cuisine {
 }
 
 export interface Restaurant {
-  id: string;
-  name: string;
-  image: string;
-  gallery: string[];
-  cuisines: string[];
-  rating: number;
-  reviewCount: number;
-  priceRange: "$" | "$$" | "$$$" | "$$$$";
-  deliveryTime: string;
-  distance: string;
-  address: string;
-  hours: string;
-  isOpen: boolean;
-  isPremium?: boolean;
-  discount?: string;
-  tags: string[];
-  description: string;
+	id: string;
+	name: string;
+	image: string;
+	gallery: string[];
+	cuisines: string[];
+	rating: number;
+	reviewCount: number;
+	priceRange: "₹" | "₹₹" | "₹₹₹" | "₹₹₹₹";
+	deliveryTime: string;
+	distance: string;
+	address: string;
+	hours: string;
+	isOpen: boolean;
+	isPremium?: boolean;
+	discount?: string;
+	tags: string[];
+	description: string;
 }
 
 export interface MenuItem {
